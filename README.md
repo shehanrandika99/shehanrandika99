@@ -21,15 +21,9 @@
 
 ## `>` whoami
 
-```yaml
-role:        Software Engineer · Full-stack developer
-based_in:    Sri Lanka 🇱🇰
-education:   BSc (Hons) Software Engineering — University of Plymouth
-builds:      ASP.NET Core APIs · React / Angular apps · real-time workflows
-cares_about: clear business rules · maintainable code · small UX details
-exploring:   automated testing · AI-assisted development
-ask_me:      .NET · Java · TypeScript · PostgreSQL · full-stack
-```
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/shehanrandika99/shehanrandika99/main/assets/terminal.svg" alt="Terminal running neofetch --whoami. Role: Software Engineer and full-stack developer. Location: Sri Lanka. Education: BSc (Hons) Software Engineering, University of Plymouth. Builds: ASP.NET Core APIs, React and Angular apps, real-time workflows. Cares about: clear business rules, maintainable code, UX details. Exploring: automated testing and AI-assisted development. Ask me about: .NET, Java, TypeScript, PostgreSQL. Status: open to interesting problems.">
+</p>
 
 ## `>` what I build
 

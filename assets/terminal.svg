@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="522" viewBox="0 0 900 522" role="img" aria-labelledby="tt td">
+  <title id="tt">shehan@arch — neofetch --whoami</title>
+  <desc id="td">Terminal screen. Role: Role: Software Engineer · Full-stack developer. Location: Sri Lanka · UTC+05:30. Education: BSc (Hons) Software Engineering — Univ. of Plymouth. Builds: ASP.NET Core APIs · React / Angular · real-time. Cares: clear business rules · maintainable code · UX. Exploring: automated testing · AI-assisted development. Ask me: .NET · Java · TypeScript · PostgreSQL. Uptime: always shipping. Status: open to interesting problems. Contact: agsrandika@gmail.com.</desc>
+  <defs>
+    <clipPath id="c0"><rect x="86.14999999999999" y="73" width="147.64999999999998" height="21"><animate attributeName="width" values="0;0.0;8.7;17.4;26.1;34.7;43.4;52.1;60.8;69.5;78.2;86.9;95.5;104.2;112.9;121.6;130.3;139.0;147.6" keyTimes="0;0.3073;0.3464;0.3855;0.4246;0.4637;0.5028;0.5419;0.5810;0.6201;0.6592;0.6983;0.7374;0.7765;0.8156;0.8547;0.8939;0.9330;0.9721" calcMode="discrete" dur="1.79s" begin="0s" fill="freeze"/></rect></clipPath><clipPath id="c1"><rect x="86.14999999999999" y="360" width="105.39999999999999" height="21"><animate attributeName="width" values="0;0.0;8.8;17.6;26.3;35.1;43.9;52.7;61.5;70.3;79.0;87.8;96.6;105.4" keyTimes="0;0.7855;0.8024;0.8193;0.8361;0.8530;0.8699;0.8867;0.9036;0.9205;0.9373;0.9542;0.9711;0.9880" calcMode="discrete" dur="4.15s" begin="0s" fill="freeze"/></rect></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" fill-opacity=".22"/></pattern>
+    <radialGradient id="vig" cx="50%" cy="45%" r="75%"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></radialGradient>
+    <filter id="glow" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="1.1" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <style>
+    text { font: 14px ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace; fill: #C9D1D9; white-space: pre; }
+    .dim { fill: #5C6773; } .g { fill: #4ADE80; } .c { fill: #22D3EE; } .y { fill: #FACC15; } .r { fill: #F87171; } .b { font-weight: 700; }
+    .cube { fill: #4ADE80; }
+    .cmd { fill: #E6EDF3; }
+    .title { font-size: 12px; fill: #5C6773; }
+    .ln { animation: show .01s linear both; }
+    .cursor { fill: #4ADE80; animation: blink 1s steps(1) infinite; }
+    .screen { animation: flicker 6s linear infinite; }
+    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes flicker { 0%, 96%, 100% { opacity: 1; } 97% { opacity: .92; } 98% { opacity: 1; } 99% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { .ln, .cursor, .screen { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="521" rx="12" fill="#0A0E14" stroke="#1F2A37"/>
+  <path d="M12.5 0.5 H887.5 A12 12 0 0 1 899.5 12.5 V36 H0.5 V12.5 A12 12 0 0 1 12.5 0.5 Z" fill="#11161F"/>
+  <line x1="0.5" y1="36" x2="899.5" y2="36" stroke="#1F2A37"/>
+  <circle cx="22" cy="18" r="6" fill="#FF5F57"/><circle cx="42" cy="18" r="6" fill="#FEBC2E"/><circle cx="62" cy="18" r="6" fill="#28C840"/>
+  <text class="title" x="450" y="22" text-anchor="middle">shehan@arch: ~ — zsh — 120×32</text>
+  <g class="screen" filter="url(#glow)">
+<g class="ln" style="animation-delay:0.30s"><text x="28.0" y="66"><tspan class="dim">┌─[</tspan><tspan class="g b">shehan</tspan><tspan class="dim">@</tspan><tspan class="c b">arch</tspan><tspan class="dim">]─[</tspan><tspan class="y">~</tspan><tspan class="dim">]</tspan></text></g>
+<g class="ln" style="animation-delay:0.30s"><text x="28.0" y="87"><tspan class="dim">└──╼ </tspan><tspan class="r b">$</tspan></text><text x="87.1" y="87" class="cmd" clip-path="url(#c0)">neofetch --whoami</text></g>
+<g class="ln" style="animation-delay:1.94s"><text x="28.0" y="114" class="cube">        +--------------+</text><text x="256.1" y="114"><tspan class="g b">shehan</tspan><tspan class="dim">@</tspan><tspan class="c b">arch</tspan></text></g>
+<g class="ln" style="animation-delay:2.01s"><text x="28.0" y="135" class="cube">       /              /|</text><text x="256.1" y="135" class="dim">-----------</text></g>
+<g class="ln" style="animation-delay:2.08s"><text x="28.0" y="156" class="cube">      /              / |</text><text x="256.1" y="156"><tspan class="c b">Role</tspan><tspan class="dim">&#160;&#160;&#160;&#160;&#160;&#160;&#160;</tspan>Software Engineer · Full-stack developer</text></g>
+<g class="ln" style="animation-delay:2.15s"><text x="28.0" y="177" class="cube">     +--------------+  |</text><text x="256.1" y="177"><tspan class="c b">Location</tspan><tspan class="dim">&#160;&#160;&#160;</tspan>Sri Lanka · UTC+05:30</text></g>
+<g class="ln" style="animation-delay:2.22s"><text x="28.0" y="198" class="cube">     |  ╔═╗ ╦═╗     |  |</text><text x="256.1" y="198"><tspan class="c b">Education</tspan><tspan class="dim">&#160;&#160;</tspan>BSc (Hons) Software Engineering — Univ. of Plymouth</text></g>
+<g class="ln" style="animation-delay:2.29s"><text x="28.0" y="219" class="cube">     |  ╚═╗ ╠╦╝     |  |</text><text x="256.1" y="219"><tspan class="c b">Builds</tspan><tspan class="dim">&#160;&#160;&#160;&#160;&#160;</tspan>ASP.NET Core APIs · React / Angular · real-time</text></g>
+<g class="ln" style="animation-delay:2.36s"><text x="28.0" y="240" class="cube">     |  ╚═╝ ╩╚═     |  +</text><text x="256.1" y="240"><tspan class="c b">Cares</tspan><tspan class="dim">&#160;&#160;&#160;&#160;&#160;&#160;</tspan>clear business rules · maintainable code · UX</text></g>
+<g class="ln" style="animation-delay:2.43s"><text x="28.0" y="261" class="cube">     |              | /</text><text x="256.1" y="261"><tspan class="c b">Exploring</tspan><tspan class="dim">&#160;&#160;</tspan>automated testing · AI-assisted development</text></g>
+<g class="ln" style="animation-delay:2.50s"><text x="28.0" y="282" class="cube">     |   ~/dev $_   |/</text><text x="256.1" y="282"><tspan class="c b">Ask me</tspan><tspan class="dim">&#160;&#160;&#160;&#160;&#160;</tspan>.NET · Java · TypeScript · PostgreSQL</text></g>
+<g class="ln" style="animation-delay:2.57s"><text x="28.0" y="303" class="cube">     +--------------+</text><text x="256.1" y="303"><tspan class="c b">Uptime</tspan><tspan class="dim">&#160;&#160;&#160;&#160;&#160;</tspan>always shipping</text></g>
+<g class="ln" style="animation-delay:2.64s"><rect x="256.1" y="311" width="24" height="15" rx="2" fill="#5C6773"/><rect x="282.1" y="311" width="24" height="15" rx="2" fill="#F87171"/><rect x="308.1" y="311" width="24" height="15" rx="2" fill="#4ADE80"/><rect x="334.1" y="311" width="24" height="15" rx="2" fill="#FACC15"/><rect x="360.1" y="311" width="24" height="15" rx="2" fill="#60A5FA"/><rect x="386.1" y="311" width="24" height="15" rx="2" fill="#C084FC"/><rect x="412.1" y="311" width="24" height="15" rx="2" fill="#22D3EE"/><rect x="438.1" y="311" width="24" height="15" rx="2" fill="#C9D1D9"/></g>
+<g class="ln" style="animation-delay:3.01s"><text x="28.0" y="353"><tspan class="dim">┌─[</tspan><tspan class="g b">shehan</tspan><tspan class="dim">@</tspan><tspan class="c b">arch</tspan><tspan class="dim">]─[</tspan><tspan class="y">~/projects</tspan><tspan class="dim">]</tspan></text></g>
+<g class="ln" style="animation-delay:3.01s"><text x="28.0" y="374"><tspan class="dim">└──╼ </tspan><tspan class="r b">$</tspan></text><text x="87.1" y="374" class="cmd" clip-path="url(#c1)">./hire-me.sh</text></g>
+<g class="ln" style="animation-delay:4.35s"><text x="28.0" y="395"><tspan class="dim">[</tspan><tspan class="g">✓</tspan><tspan class="dim">]</tspan> status&#160;&#160;&#160;&#160;<tspan class="g">open to interesting problems</tspan></text></g>
+<g class="ln" style="animation-delay:4.53s"><text x="28.0" y="416"><tspan class="dim">[</tspan><tspan class="g">✓</tspan><tspan class="dim">]</tspan> contact&#160;&#160;&#160;<tspan class="c">agsrandika@gmail.com</tspan></text></g>
+<g class="ln" style="animation-delay:4.71s"><text x="28.0" y="437"><tspan class="dim">[</tspan><tspan class="g">✓</tspan><tspan class="dim">]</tspan> portfolio <tspan class="c">shehanrandika.onrender.com</tspan></text></g>
+<g class="ln" style="animation-delay:5.19s"><text x="28.0" y="466"><tspan class="dim">┌─[</tspan><tspan class="g b">shehan</tspan><tspan class="dim">@</tspan><tspan class="c b">arch</tspan><tspan class="dim">]─[</tspan><tspan class="y">~</tspan><tspan class="dim">]</tspan></text></g>
+<g class="ln" style="animation-delay:5.19s"><text x="28.0" y="487"><tspan class="dim">└──╼ </tspan><tspan class="r b">$</tspan></text><rect class="cursor" x="87.1" y="475" width="8.45" height="16"/></g>
+  </g>
+  <rect x="1" y="37" width="898" height="484" fill="url(#scan)" pointer-events="none"/>
+  <rect x="1" y="37" width="898" height="484" rx="11" fill="url(#vig)" pointer-events="none"/>
+</svg>
