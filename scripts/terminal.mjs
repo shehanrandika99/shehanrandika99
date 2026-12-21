@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Builds assets/terminal.svg: an animated "hacker terminal" whoami card.
-// A neofetch-style screen: ASCII 3D cube + profile info, commands typed live.
+// A neofetch-style screen: rotating 4D tesseract hologram + profile info, commands typed live.
 // Static by design (run once, commit). Plays once per page load; the finished
 // screen is the non-animated fallback.
 
@@ -13,19 +13,6 @@ const C = {
   green: '#4ADE80', cyan: '#22D3EE', red: '#F87171', yellow: '#FACC15', magenta: '#C084FC', blue: '#60A5FA',
 };
 const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
-
-const CUBE = [
-  '        +--------------+',
-  '       /              /|',
-  '      /              / |',
-  '     +--------------+  |',
-  '     |  ╔═╗ ╦═╗     |  |',
-  '     |  ╚═╗ ╠╦╝     |  |',
-  '     |  ╚═╝ ╩╚═     |  +',
-  '     |              | /',
-  '     |   ~/dev $_   |/',
-  '     +--------------+',
-];
 
 const INFO = [
   ['Role', 'Software Engineer · Full-stack developer'],
@@ -77,12 +64,49 @@ function prompt(dir, cmd, start) {
 let tEnd = prompt('~', 'neofetch --whoami', 0.3);
 y += 6;
 const infoCol = 27;
-const rows = Math.max(CUBE.length, INFO.length + 3);
+const rows = INFO.length + 3;
 const header = `<tspan class="g b">shehan</tspan><tspan class="dim">@</tspan><tspan class="c b">arch</tspan>`;
+
+// Hologram in the logo slot: a 4D tesseract rotating in the XW and YZ planes.
+// The shape repeats every 90deg, so frames 0..F cover a quarter turn and loop seamlessly.
+function tesseract(cx, cy, scale, start) {
+  const V = [];
+  for (let i = 0; i < 16; i++) V.push([0, 1, 2, 3].map((b) => ((i >> b) & 1 ? 1 : -1)));
+  const E = [];
+  for (let i = 0; i < 16; i++) for (let b = 0; b < 4; b++) if (!(i & (1 << b))) E.push([i, i | (1 << b)]);
+  const F = 60, DUR = 5;
+  const project = (th) => V.map(([x, y, z, w]) => {
+    [x, w] = [x * Math.cos(th) - w * Math.sin(th), x * Math.sin(th) + w * Math.cos(th)];
+    [y, z] = [y * Math.cos(th) - z * Math.sin(th), y * Math.sin(th) + z * Math.cos(th)];
+    const k = 1 / (3 - w); x *= k; y *= k; z *= k;                          // 4D -> 3D
+    [x, z] = [x * Math.cos(0.6) - z * Math.sin(0.6), x * Math.sin(0.6) + z * Math.cos(0.6)];
+    [y, z] = [y * Math.cos(0.35) - z * Math.sin(0.35), y * Math.sin(0.35) + z * Math.cos(0.35)];
+    const s = 1 / (5 - z);                                                 // 3D -> 2D
+    return [x * s, y * s];
+  });
+  const raw = [];
+  for (let f = 0; f < F; f++) raw.push(project((f / F) * (Math.PI / 2)));
+  // Fit every frame into the logo box (scale fixed across frames so it doesn't pulse).
+  const all = raw.flat(), ext = Math.max(...all.map(([x, y]) => Math.max(Math.abs(x), Math.abs(y))));
+  const k = scale / 2 / ext;
+  const d = (P) => E.map(([a, b]) => `M${(cx + P[a][0] * k).toFixed(1)} ${(cy + P[a][1] * k).toFixed(1)}L${(cx + P[b][0] * k).toFixed(1)} ${(cy + P[b][1] * k).toFixed(1)}`).join('');
+  // CSS flip-book: each frame is visible for 1/F of the loop (no SMIL needed).
+  const paths = raw.map((P, f) => `<path class="tf${f ? '' : ' f0'}" style="animation-delay:${(-(f / F) * DUR).toFixed(3)}s" d="${d(P)}"/>`).join('');
+  return `<style>
+    .tess path { fill: none; stroke: ${C.green}; stroke-width: 1.3; stroke-linecap: round; opacity: 0; animation: tf ${DUR}s steps(1, end) infinite; }
+    .tess path.f0 { opacity: 1; }
+    @keyframes tf { 0% { opacity: 1; } ${(100 / F).toFixed(3)}% { opacity: 0; } 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .tess path { animation: none; } }
+  </style>
+  <g class="ln" style="animation-delay:${start.toFixed(2)}s"><g class="tess">${paths}</g></g>`;
+}
+const y0 = y;
+html += tesseract(col(11.5), y0 + LH * 4 - 4, 178, tEnd + 0.15);
+html += `<g class="ln" style="animation-delay:${(tEnd + 0.4).toFixed(2)}s">${t(col(3), y0 + LH * (rows - 1), '&gt; rendering 4D_', 'dim')}</g>\n`;
+
 for (let i = 0; i < rows; i++) {
   const d = tEnd + 0.15 + i * 0.07;
   let s = '';
-  if (CUBE[i]) s += t(col(0), y, esc(CUBE[i]), 'cube');
   const k = i;
   if (k === 0) s += t(col(infoCol), y, header);
   else if (k === 1) s += t(col(infoCol), y, '-'.repeat(11), 'dim');
