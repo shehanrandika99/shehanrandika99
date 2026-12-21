@@ -1,0 +1,60 @@
+name: Profile 3D visuals
+
+# Regenerates the 3D month-by-month chart, the 3D contribution calendar and the
+# snake every day, then publishes them to the `output` branch (main stays clean).
+on:
+  schedule:
+    - cron: "30 18 * * *" # 00:00 Sri Lanka time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile-3d.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-3d
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      # 1. Custom isometric month-by-month chart (scripts/monthly-3d.mjs).
+      #    Without a PAT it reads the public calendar, which shows the same
+      #    number as your profile. Add a CONTRIB_PAT secret (classic, read:user)
+      #    to switch to the GraphQL API.
+      - name: Monthly 3D chart
+        env:
+          GH_TOKEN: ${{ secrets.CONTRIB_PAT }}
+        run: node scripts/monthly-3d.mjs --user "${{ github.repository_owner }}" --out dist
+
+      # 2. Isometric 3D contribution calendar.
+      - name: 3D contribution calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.CONTRIB_PAT || secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - run: cp -r profile-3d-contrib dist/
+
+      # 3. Contribution snake (dark + light).
+      - name: Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?palette=github-light
+            dist/snake-dark.svg?palette=github-dark
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          commit_message: "chore: refresh profile visuals"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
