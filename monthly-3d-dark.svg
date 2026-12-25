@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">949 contributions in the last 12 months</title>
+  <desc id="desc">Month by month: Jan 2026: 58, Feb 2026: 82, Mar 2026: 5, Apr 2026: 2, May 2026: 0, Jun 2026: 12, Jul 2026: 39, Aug 2026: 9, Sep 2026: 0, Oct 2026: 261, Nov 2026: 44, Dec 2026: 437.</desc>
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#22C55E" stop-opacity=".22"/><stop offset="1" stop-color="#22C55E" stop-opacity="0"/></radialGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .big { font: 700 44px 'Segoe UI', Ubuntu, Arial, sans-serif; fill: #E6EDF3; }
+    .sub { font-size: 15px; fill: #8B949E; }
+    .eyebrow { font: 600 11px ui-monospace, 'Fira Code', Consolas, monospace; letter-spacing: 2px; fill: #4ADE80; }
+    .ck { font-size: 11px; fill: #8B949E; }
+    .cv { font-size: 15px; font-weight: 700; fill: #E6EDF3; }
+    .mon { font-size: 12px; fill: #8B949E; text-anchor: middle; }
+    .val { font-size: 12px; font-weight: 700; fill: #E6EDF3; text-anchor: middle; animation: fade .5s ease both; }
+    .peak .val { fill: #4ADE80; font-size: 14px; }
+    .peaklbl { font: 700 10px ui-monospace, Consolas, monospace; letter-spacing: 2px; fill: #4ADE80; text-anchor: middle; }
+    .chip { animation: fade .6s ease both; }
+    .crown { animation: fade .6s ease both; }
+    .float { animation: float 3s ease-in-out infinite; }
+    .peak polygon:last-of-type { filter: url(#glow); }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @media (prefers-reduced-motion: reduce) { .val, .chip, .crown, .float { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="899" height="479" rx="14" fill="#0D1117" stroke="#26362D"/>
+  <ellipse cx="426" cy="398" rx="420" ry="120" fill="url(#halo)"/>
+  <text class="eyebrow" x="32" y="40">CONTRIBUTIONS · MONTH BY MONTH</text>
+  <text class="big" x="32" y="90">949</text>
+  <text class="sub" x="32" y="114">contributions in the last 12 months · Jan 2026 — Dec 2026</text>
+  <g class="chip" style="animation-delay:0.20s">
+      <rect x="558" y="30" width="150" height="48" rx="10" fill="#111A15" stroke="#1F3A2A"/>
+      <text class="ck" x="572" y="49">Best month</text>
+      <text class="cv" x="572" y="68">Dec · 437</text>
+    </g>
+<g class="chip" style="animation-delay:0.32s">
+      <rect x="718" y="30" width="150" height="48" rx="10" fill="#111A15" stroke="#1F3A2A"/>
+      <text class="ck" x="732" y="49">Monthly avg</text>
+      <text class="cv" x="732" y="68">79</text>
+    </g>
+<g class="chip" style="animation-delay:0.44s">
+      <rect x="558" y="88" width="150" height="48" rx="10" fill="#111A15" stroke="#1F3A2A"/>
+      <text class="ck" x="572" y="107">Active days</text>
+      <text class="cv" x="572" y="126">61</text>
+    </g>
+<g class="chip" style="animation-delay:0.56s">
+      <rect x="718" y="88" width="150" height="48" rx="10" fill="#111A15" stroke="#1F3A2A"/>
+      <text class="ck" x="732" y="107">Longest streak</text>
+      <text class="cv" x="732" y="126">5 days</text>
+    </g>
+  <g class="slab">
+      <polygon points="32.8,335.9 718.3,444.5 718.3,430.5 32.8,321.9" fill="#0B120E"/>
+      <polygon points="774.4,393.9 718.3,444.5 718.3,430.5 774.4,379.9" fill="#08100B"/>
+      <polygon points="89.0,271.3 774.4,379.9 718.3,430.5 32.8,321.9" fill="#131C17"/>
+      <g stroke="#1C2B22" stroke-width="1" fill="none" stroke-dasharray="2 4"><polyline points="99.8,273.0 43.7,323.6"/><polyline points="155.2,281.8 99.0,332.4"/><polyline points="210.5,290.6 154.3,341.1"/><polyline points="265.8,299.3 209.6,349.9"/><polyline points="321.1,308.1 264.9,358.7"/><polyline points="376.4,316.8 320.2,367.4"/><polyline points="431.7,325.6 375.5,376.2"/><polyline points="487.0,334.4 430.8,384.9"/><polyline points="542.3,343.1 486.2,393.7"/><polyline points="597.6,351.9 541.5,402.5"/><polyline points="653.0,360.6 596.8,411.2"/><polyline points="708.3,369.4 652.1,420.0"/><polyline points="763.6,378.2 707.4,428.7"/><polyline points="60.9,296.6 746.3,405.2"/></g>
+    </g>
+  <g class="bar">
+      <polygon points="69.2,312.1 102.8,317.4 102.8,298.8 69.2,293.5" fill="#0A321E"><animate attributeName="points" values="69.2,312.1 102.8,317.4 102.8,317.4 69.2,312.1;69.2,312.1 102.8,317.4 102.8,317.4 69.2,312.1;69.2,312.1 102.8,317.4 102.8,298.8 69.2,293.5;69.2,312.1 102.8,317.4 102.8,298.8 69.2,293.5" keyTimes="0;0.063;0.438;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="129.6,293.3 102.8,317.4 102.8,298.8 129.6,274.7" fill="#072517"><animate attributeName="points" values="129.6,293.3 102.8,317.4 102.8,317.4 129.6,293.3;129.6,293.3 102.8,317.4 102.8,317.4 129.6,293.3;129.6,293.3 102.8,317.4 102.8,298.8 129.6,274.7;129.6,293.3 102.8,317.4 102.8,298.8 129.6,274.7" keyTimes="0;0.063;0.438;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="96.0,269.4 129.6,274.7 102.8,298.8 69.2,293.5" fill="#0E4429"><animate attributeName="points" values="96.0,288.0 129.6,293.3 102.8,317.4 69.2,312.1;96.0,288.0 129.6,293.3 102.8,317.4 69.2,312.1;96.0,269.4 129.6,274.7 102.8,298.8 69.2,293.5;96.0,269.4 129.6,274.7 102.8,298.8 69.2,293.5" keyTimes="0;0.063;0.438;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="99.4" y="272.1" style="animation-delay:0.85s">58</text>
+      <text class="mon" x="67.3" y="360.0">Jan</text>
+    </g>
+<g class="bar">
+      <polygon points="124.6,320.8 158.1,326.2 158.1,299.9 124.6,294.6" fill="#0A321E"><animate attributeName="points" values="124.6,320.8 158.1,326.2 158.1,326.2 124.6,320.8;124.6,320.8 158.1,326.2 158.1,326.2 124.6,320.8;124.6,320.8 158.1,326.2 158.1,299.9 124.6,294.6;124.6,320.8 158.1,326.2 158.1,299.9 124.6,294.6" keyTimes="0;0.100;0.475;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="184.9,302.1 158.1,326.2 158.1,299.9 184.9,275.8" fill="#072517"><animate attributeName="points" values="184.9,302.1 158.1,326.2 158.1,326.2 184.9,302.1;184.9,302.1 158.1,326.2 158.1,326.2 184.9,302.1;184.9,302.1 158.1,326.2 158.1,299.9 184.9,275.8;184.9,302.1 158.1,326.2 158.1,299.9 184.9,275.8" keyTimes="0;0.100;0.475;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="151.3,270.5 184.9,275.8 158.1,299.9 124.6,294.6" fill="#0E4429"><animate attributeName="points" values="151.3,296.8 184.9,302.1 158.1,326.2 124.6,320.8;151.3,296.8 184.9,302.1 158.1,326.2 124.6,320.8;151.3,270.5 184.9,275.8 158.1,299.9 124.6,294.6;151.3,270.5 184.9,275.8 158.1,299.9 124.6,294.6" keyTimes="0;0.100;0.475;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="154.7" y="273.2" style="animation-delay:0.94s">82</text>
+      <text class="mon" x="122.6" y="368.8">Feb</text>
+    </g>
+<g class="bar">
+      <polygon points="179.9,329.6 213.4,334.9 213.4,326.9 179.9,321.6" fill="#0A321E"><animate attributeName="points" values="179.9,329.6 213.4,334.9 213.4,334.9 179.9,329.6;179.9,329.6 213.4,334.9 213.4,334.9 179.9,329.6;179.9,329.6 213.4,334.9 213.4,326.9 179.9,321.6;179.9,329.6 213.4,334.9 213.4,326.9 179.9,321.6" keyTimes="0;0.138;0.513;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="240.2,310.8 213.4,334.9 213.4,326.9 240.2,302.8" fill="#072517"><animate attributeName="points" values="240.2,310.8 213.4,334.9 213.4,334.9 240.2,310.8;240.2,310.8 213.4,334.9 213.4,334.9 240.2,310.8;240.2,310.8 213.4,334.9 213.4,326.9 240.2,302.8;240.2,310.8 213.4,334.9 213.4,326.9 240.2,302.8" keyTimes="0;0.138;0.513;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="206.6,297.5 240.2,302.8 213.4,326.9 179.9,321.6" fill="#0E4429"><animate attributeName="points" values="206.6,305.5 240.2,310.8 213.4,334.9 179.9,329.6;206.6,305.5 240.2,310.8 213.4,334.9 179.9,329.6;206.6,297.5 240.2,302.8 213.4,326.9 179.9,321.6;206.6,297.5 240.2,302.8 213.4,326.9 179.9,321.6" keyTimes="0;0.138;0.513;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="210.0" y="300.2" style="animation-delay:1.03s">5</text>
+      <text class="mon" x="177.9" y="377.5">Mar</text>
+    </g>
+<g class="bar">
+      <polygon points="235.2,338.4 268.8,343.7 268.8,335.7 235.2,330.4" fill="#0A321E"><animate attributeName="points" values="235.2,338.4 268.8,343.7 268.8,343.7 235.2,338.4;235.2,338.4 268.8,343.7 268.8,343.7 235.2,338.4;235.2,338.4 268.8,343.7 268.8,335.7 235.2,330.4;235.2,338.4 268.8,343.7 268.8,335.7 235.2,330.4" keyTimes="0;0.175;0.550;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="295.5,319.6 268.8,343.7 268.8,335.7 295.5,311.6" fill="#072517"><animate attributeName="points" values="295.5,319.6 268.8,343.7 268.8,343.7 295.5,319.6;295.5,319.6 268.8,343.7 268.8,343.7 295.5,319.6;295.5,319.6 268.8,343.7 268.8,335.7 295.5,311.6;295.5,319.6 268.8,343.7 268.8,335.7 295.5,311.6" keyTimes="0;0.175;0.550;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="261.9,306.3 295.5,311.6 268.8,335.7 235.2,330.4" fill="#0E4429"><animate attributeName="points" values="261.9,314.3 295.5,319.6 268.8,343.7 235.2,338.4;261.9,314.3 295.5,319.6 268.8,343.7 235.2,338.4;261.9,306.3 295.5,311.6 268.8,335.7 235.2,330.4;261.9,306.3 295.5,311.6 268.8,335.7 235.2,330.4" keyTimes="0;0.175;0.550;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="265.3" y="309.0" style="animation-delay:1.12s">2</text>
+      <text class="mon" x="233.3" y="386.3">Apr</text>
+    </g>
+<g class="bar">
+      <polygon points="290.5,347.1 324.1,352.4 324.1,350.4 290.5,345.1" fill="#121A15"><animate attributeName="points" values="290.5,347.1 324.1,352.4 324.1,352.4 290.5,347.1;290.5,347.1 324.1,352.4 324.1,352.4 290.5,347.1;290.5,347.1 324.1,352.4 324.1,350.4 290.5,345.1;290.5,347.1 324.1,352.4 324.1,350.4 290.5,345.1" keyTimes="0;0.213;0.588;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="350.8,328.4 324.1,352.4 324.1,350.4 350.8,326.4" fill="#0E1511"><animate attributeName="points" values="350.8,328.4 324.1,352.4 324.1,352.4 350.8,328.4;350.8,328.4 324.1,352.4 324.1,352.4 350.8,328.4;350.8,328.4 324.1,352.4 324.1,350.4 350.8,326.4;350.8,328.4 324.1,352.4 324.1,350.4 350.8,326.4" keyTimes="0;0.213;0.588;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="317.2,321.0 350.8,326.4 324.1,350.4 290.5,345.1" fill="#1B2620"><animate attributeName="points" values="317.2,323.0 350.8,328.4 324.1,352.4 290.5,347.1;317.2,323.0 350.8,328.4 324.1,352.4 290.5,347.1;317.2,321.0 350.8,326.4 324.1,350.4 290.5,345.1;317.2,321.0 350.8,326.4 324.1,350.4 290.5,345.1" keyTimes="0;0.213;0.588;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="320.7" y="323.7" style="animation-delay:1.21s">0</text>
+      <text class="mon" x="288.6" y="395.0">May</text>
+    </g>
+<g class="bar">
+      <polygon points="345.8,355.9 379.4,361.2 379.4,353.2 345.8,347.9" fill="#0A321E"><animate attributeName="points" values="345.8,355.9 379.4,361.2 379.4,361.2 345.8,355.9;345.8,355.9 379.4,361.2 379.4,361.2 345.8,355.9;345.8,355.9 379.4,361.2 379.4,353.2 345.8,347.9;345.8,355.9 379.4,361.2 379.4,353.2 345.8,347.9" keyTimes="0;0.250;0.625;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="406.1,337.1 379.4,361.2 379.4,353.2 406.1,329.1" fill="#072517"><animate attributeName="points" values="406.1,337.1 379.4,361.2 379.4,361.2 406.1,337.1;406.1,337.1 379.4,361.2 379.4,361.2 406.1,337.1;406.1,337.1 379.4,361.2 379.4,353.2 406.1,329.1;406.1,337.1 379.4,361.2 379.4,353.2 406.1,329.1" keyTimes="0;0.250;0.625;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="372.6,323.8 406.1,329.1 379.4,353.2 345.8,347.9" fill="#0E4429"><animate attributeName="points" values="372.6,331.8 406.1,337.1 379.4,361.2 345.8,355.9;372.6,331.8 406.1,337.1 379.4,361.2 345.8,355.9;372.6,323.8 406.1,329.1 379.4,353.2 345.8,347.9;372.6,323.8 406.1,329.1 379.4,353.2 345.8,347.9" keyTimes="0;0.250;0.625;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="376.0" y="326.5" style="animation-delay:1.30s">12</text>
+      <text class="mon" x="343.9" y="403.8">Jun</text>
+    </g>
+<g class="bar">
+      <polygon points="401.1,364.7 434.7,370.0 434.7,357.5 401.1,352.2" fill="#0A321E"><animate attributeName="points" values="401.1,364.7 434.7,370.0 434.7,370.0 401.1,364.6;401.1,364.7 434.7,370.0 434.7,370.0 401.1,364.6;401.1,364.7 434.7,370.0 434.7,357.5 401.1,352.2;401.1,364.7 434.7,370.0 434.7,357.5 401.1,352.2" keyTimes="0;0.287;0.662;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="461.4,345.9 434.7,370.0 434.7,357.5 461.4,333.4" fill="#072517"><animate attributeName="points" values="461.4,345.9 434.7,370.0 434.7,370.0 461.4,345.9;461.4,345.9 434.7,370.0 434.7,370.0 461.4,345.9;461.4,345.9 434.7,370.0 434.7,357.5 461.4,333.4;461.4,345.9 434.7,370.0 434.7,357.5 461.4,333.4" keyTimes="0;0.287;0.662;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="427.9,328.1 461.4,333.4 434.7,357.5 401.1,352.2" fill="#0E4429"><animate attributeName="points" values="427.9,340.6 461.4,345.9 434.7,370.0 401.1,364.6;427.9,340.6 461.4,345.9 434.7,370.0 401.1,364.6;427.9,328.1 461.4,333.4 434.7,357.5 401.1,352.2;427.9,328.1 461.4,333.4 434.7,357.5 401.1,352.2" keyTimes="0;0.287;0.662;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="431.3" y="330.8" style="animation-delay:1.39s">39</text>
+      <text class="mon" x="399.2" y="412.6">Jul</text>
+    </g>
+<g class="bar">
+      <polygon points="456.4,373.4 490.0,378.7 490.0,370.7 456.4,365.4" fill="#0A321E"><animate attributeName="points" values="456.4,373.4 490.0,378.7 490.0,378.7 456.4,373.4;456.4,373.4 490.0,378.7 490.0,378.7 456.4,373.4;456.4,373.4 490.0,378.7 490.0,370.7 456.4,365.4;456.4,373.4 490.0,378.7 490.0,370.7 456.4,365.4" keyTimes="0;0.325;0.700;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="516.8,354.6 490.0,378.7 490.0,370.7 516.8,346.6" fill="#072517"><animate attributeName="points" values="516.8,354.6 490.0,378.7 490.0,378.7 516.8,354.6;516.8,354.6 490.0,378.7 490.0,378.7 516.8,354.6;516.8,354.6 490.0,378.7 490.0,370.7 516.8,346.6;516.8,354.6 490.0,378.7 490.0,370.7 516.8,346.6" keyTimes="0;0.325;0.700;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="483.2,341.3 516.8,346.6 490.0,370.7 456.4,365.4" fill="#0E4429"><animate attributeName="points" values="483.2,349.3 516.8,354.6 490.0,378.7 456.4,373.4;483.2,349.3 516.8,354.6 490.0,378.7 456.4,373.4;483.2,341.3 516.8,346.6 490.0,370.7 456.4,365.4;483.2,341.3 516.8,346.6 490.0,370.7 456.4,365.4" keyTimes="0;0.325;0.700;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="486.6" y="344.0" style="animation-delay:1.48s">9</text>
+      <text class="mon" x="454.5" y="421.3">Aug</text>
+    </g>
+<g class="bar">
+      <polygon points="511.7,382.2 545.3,387.5 545.3,385.5 511.7,380.2" fill="#121A15"><animate attributeName="points" values="511.7,382.2 545.3,387.5 545.3,387.5 511.7,382.2;511.7,382.2 545.3,387.5 545.3,387.5 511.7,382.2;511.7,382.2 545.3,387.5 545.3,385.5 511.7,380.2;511.7,382.2 545.3,387.5 545.3,385.5 511.7,380.2" keyTimes="0;0.362;0.738;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="572.1,363.4 545.3,387.5 545.3,385.5 572.1,361.4" fill="#0E1511"><animate attributeName="points" values="572.1,363.4 545.3,387.5 545.3,387.5 572.1,363.4;572.1,363.4 545.3,387.5 545.3,387.5 572.1,363.4;572.1,363.4 545.3,387.5 545.3,385.5 572.1,361.4;572.1,363.4 545.3,387.5 545.3,385.5 572.1,361.4" keyTimes="0;0.362;0.738;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="538.5,356.1 572.1,361.4 545.3,385.5 511.7,380.2" fill="#1B2620"><animate attributeName="points" values="538.5,358.1 572.1,363.4 545.3,387.5 511.7,382.2;538.5,358.1 572.1,363.4 545.3,387.5 511.7,382.2;538.5,356.1 572.1,361.4 545.3,385.5 511.7,380.2;538.5,356.1 572.1,361.4 545.3,385.5 511.7,380.2" keyTimes="0;0.362;0.738;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="541.9" y="358.8" style="animation-delay:1.57s">0</text>
+      <text class="mon" x="509.8" y="430.1">Sep</text>
+    </g>
+<g class="bar">
+      <polygon points="567.0,390.9 600.6,396.3 600.6,312.6 567.0,307.3" fill="#1B7D30"><animate attributeName="points" values="567.0,390.9 600.6,396.3 600.6,396.2 567.0,390.9;567.0,390.9 600.6,396.3 600.6,396.2 567.0,390.9;567.0,390.9 600.6,396.3 600.6,312.6 567.0,307.3;567.0,390.9 600.6,396.3 600.6,312.6 567.0,307.3" keyTimes="0;0.400;0.775;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="627.4,372.2 600.6,396.3 600.6,312.6 627.4,288.5" fill="#155F24"><animate attributeName="points" values="627.4,372.2 600.6,396.3 600.6,396.2 627.4,372.2;627.4,372.2 600.6,396.3 600.6,396.2 627.4,372.2;627.4,372.2 600.6,396.3 600.6,312.6 627.4,288.5;627.4,372.2 600.6,396.3 600.6,312.6 627.4,288.5" keyTimes="0;0.400;0.775;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="593.8,283.2 627.4,288.5 600.6,312.6 567.0,307.3" fill="#26A641"><animate attributeName="points" values="593.8,366.8 627.4,372.2 600.6,396.2 567.0,390.9;593.8,366.8 627.4,372.2 600.6,396.2 567.0,390.9;593.8,283.2 627.4,288.5 600.6,312.6 567.0,307.3;593.8,283.2 627.4,288.5 600.6,312.6 567.0,307.3" keyTimes="0;0.400;0.775;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="597.2" y="285.9" style="animation-delay:1.66s">261</text>
+      <text class="mon" x="565.1" y="438.8">Oct</text>
+    </g>
+<g class="bar">
+      <polygon points="622.4,399.7 655.9,405.0 655.9,390.9 622.4,385.6" fill="#0A321E"><animate attributeName="points" values="622.4,399.7 655.9,405.0 655.9,405.0 622.4,399.7;622.4,399.7 655.9,405.0 655.9,405.0 622.4,399.7;622.4,399.7 655.9,405.0 655.9,390.9 622.4,385.6;622.4,399.7 655.9,405.0 655.9,390.9 622.4,385.6" keyTimes="0;0.438;0.813;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="682.7,380.9 655.9,405.0 655.9,390.9 682.7,366.8" fill="#072517"><animate attributeName="points" values="682.7,380.9 655.9,405.0 655.9,405.0 682.7,380.9;682.7,380.9 655.9,405.0 655.9,405.0 682.7,380.9;682.7,380.9 655.9,405.0 655.9,390.9 682.7,366.8;682.7,380.9 655.9,405.0 655.9,390.9 682.7,366.8" keyTimes="0;0.438;0.813;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="649.1,361.5 682.7,366.8 655.9,390.9 622.4,385.6" fill="#0E4429"><animate attributeName="points" values="649.1,375.6 682.7,380.9 655.9,405.0 622.4,399.7;649.1,375.6 682.7,380.9 655.9,405.0 622.4,399.7;649.1,361.5 682.7,366.8 655.9,390.9 622.4,385.6;649.1,361.5 682.7,366.8 655.9,390.9 622.4,385.6" keyTimes="0;0.438;0.813;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="652.5" y="364.2" style="animation-delay:1.75s">44</text>
+      <text class="mon" x="620.4" y="447.6">Nov</text>
+    </g>
+<g class="bar peak">
+      <polygon points="677.7,408.5 711.2,413.8 711.2,273.8 677.7,268.5" fill="#22A957"><animate attributeName="points" values="677.7,408.5 711.2,413.8 711.2,413.8 677.7,408.4;677.7,408.5 711.2,413.8 711.2,413.8 677.7,408.4;677.7,408.5 711.2,413.8 711.2,273.8 677.7,268.5;677.7,408.5 711.2,413.8 711.2,273.8 677.7,268.5" keyTimes="0;0.475;0.850;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="738.0,389.7 711.2,413.8 711.2,273.8 738.0,249.7" fill="#178A44"><animate attributeName="points" values="738.0,389.7 711.2,413.8 711.2,413.8 738.0,389.7;738.0,389.7 711.2,413.8 711.2,413.8 738.0,389.7;738.0,389.7 711.2,413.8 711.2,273.8 738.0,249.7;738.0,389.7 711.2,413.8 711.2,273.8 738.0,249.7" keyTimes="0;0.475;0.850;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <polygon points="704.4,244.4 738.0,249.7 711.2,273.8 677.7,268.5" fill="#86EFAC"><animate attributeName="points" values="704.4,384.4 738.0,389.7 711.2,413.8 677.7,408.4;704.4,384.4 738.0,389.7 711.2,413.8 677.7,408.4;704.4,244.4 738.0,249.7 711.2,273.8 677.7,268.5;704.4,244.4 738.0,249.7 711.2,273.8 677.7,268.5" keyTimes="0;0.475;0.850;1" calcMode="spline" keySplines="0 0 1 1;0.2 0.9 0.3 1;0 0 1 1" dur="2.4s" begin="0s" fill="freeze"/></polygon>
+      <text class="val" x="707.8" y="247.1" style="animation-delay:1.84s">437</text>
+      <text class="mon" x="675.7" y="456.4">Dec</text>
+    </g>
+  <g class="crown" style="animation-delay:2.14s">
+        <g class="float"><path d="M707.8 213.1 l7 -8 l7 8 l-7 8 z" transform="translate(-7 0)" fill="#4ADE80"/>
+        <text class="peaklbl" x="707.8" y="199.1">PEAK</text></g>
+      </g>
+</svg>
