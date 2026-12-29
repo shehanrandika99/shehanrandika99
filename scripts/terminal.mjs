@@ -9,8 +9,8 @@ import { mkdir, writeFile } from 'node:fs/promises';
 const FS = 14, CW = 8.45, LH = 21;           // font size, approx mono char width, line height
 const W = 900, PADX = 28, TOP = 66;
 const C = {
-  bg: '#0A0E14', bar: '#11161F', border: '#1F2A37', text: '#C9D1D9', dim: '#5C6773',
-  green: '#4ADE80', cyan: '#22D3EE', red: '#F87171', yellow: '#FACC15', magenta: '#C084FC', blue: '#60A5FA',
+  bg: '#0C0708', bar: '#160B0D', border: '#2E1518', text: '#E6DAD8', dim: '#857270',
+  green: '#FF4B42', cyan: '#FF9A92', red: '#E5231F', yellow: '#F5ECEA', magenta: '#9E161A', blue: '#5E1015',
 };
 const esc = (s) => s.replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 
@@ -151,7 +151,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
     text { font: ${FS}px ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'DejaVu Sans Mono', Menlo, monospace; fill: ${C.text}; white-space: pre; }
     .dim { fill: ${C.dim}; } .g { fill: ${C.green}; } .c { fill: ${C.cyan}; } .y { fill: ${C.yellow}; } .r { fill: ${C.red}; } .b { font-weight: 700; }
     .cube { fill: ${C.green}; }
-    .cmd { fill: #E6EDF3; }
+    .cmd { fill: #F5ECEA; }
     .title { font-size: 12px; fill: ${C.dim}; }
     .ln { animation: show .01s linear both; }
     .cursor { fill: ${C.green}; animation: blink 1s steps(1) infinite; }

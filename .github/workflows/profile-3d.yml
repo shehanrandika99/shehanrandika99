@@ -1,6 +1,6 @@
 name: Profile 3D visuals
 
-# Regenerates the 3D month-by-month chart, the 3D contribution calendar and the
+# Regenerates the contribution-square cards, the 3D month-by-month chart, the 3D contribution calendar and the
 # snake every day, then publishes them to the `output` branch (main stays clean).
 on:
   schedule:
@@ -32,12 +32,19 @@ jobs:
           GH_TOKEN: ${{ secrets.CONTRIB_PAT }}
         run: node scripts/monthly-3d.mjs --user "${{ github.repository_owner }}" --out dist
 
+      # Contribution-square cards: about, stack, stats, streak, projects, links.
+      - name: Square cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/cards.mjs --user "${{ github.repository_owner }}" --out dist
+
       # 2. Isometric 3D contribution calendar.
       - name: 3D contribution calendar
         uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.CONTRIB_PAT || secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: scripts/profile-3d-settings.json
       - run: cp -r profile-3d-contrib dist/
 
       # 3. Contribution snake (dark + light).
@@ -46,8 +53,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-light.svg?palette=github-light
-            dist/snake-dark.svg?palette=github-dark
+            dist/snake-light.svg?color_snake=#241A1A&color_dots=#F3E7E5,#FFBDB6,#F8776D,#DC2A22,#98120F
+            dist/snake-dark.svg?color_snake=#F5ECEA&color_dots=#1F1012,#5E1015,#9E161A,#E5231F,#FF7A70
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4

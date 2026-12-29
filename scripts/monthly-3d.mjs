@@ -114,31 +114,31 @@ const avg = Math.round(total / 12);
 // ---------------------------------------------------------------- render --
 const THEMES = {
   dark: {
-    bg: '#0D1117', border: '#26362D', text: '#E6EDF3', muted: '#8B949E', accent: '#4ADE80',
-    chip: '#111A15', chipBorder: '#1F3A2A',
-    slabTop: '#131C17', slabLeft: '#0B120E', slabRight: '#08100B', grid: '#1C2B22',
+    bg: '#0C0708', border: '#2E1518', text: '#F5ECEA', muted: '#A89694', accent: '#FF4B42',
+    chip: '#160B0D', chipBorder: '#3A1A1E',
+    slabTop: '#1A0D0F', slabLeft: '#12080A', slabRight: '#0E0607', grid: '#331A1D',
     // [top, left, right] per intensity level 0..4
     levels: [
-      ['#1B2620', '#121A15', '#0E1511'],
-      ['#0E4429', '#0A321E', '#072517'],
-      ['#006D32', '#00521F', '#003F18'],
-      ['#26A641', '#1B7D30', '#155F24'],
-      ['#4ADE80', '#22A957', '#178A44'],
+      ['#2A1518', '#1D0E10', '#160A0C'],
+      ['#5E1015', '#450B0F', '#33080B'],
+      ['#9E161A', '#771013', '#5C0C0F'],
+      ['#E5231F', '#AE1916', '#861311'],
+      ['#FF4B42', '#CC3129', '#A3251F'],
     ],
-    peakTop: '#86EFAC', glow: '#22C55E',
+    peakTop: '#FF9A92', glow: '#E5231F',
   },
   light: {
-    bg: '#FFFFFF', border: '#D0D7DE', text: '#1F2328', muted: '#57606A', accent: '#15803D',
-    chip: '#F6F8FA', chipBorder: '#D8E6DC',
-    slabTop: '#F3F6F4', slabLeft: '#E2E8E4', slabRight: '#D3DBD6', grid: '#E1E8E3',
+    bg: '#FFFDFC', border: '#EBD9D6', text: '#241A1A', muted: '#6F5F5D', accent: '#C81E18',
+    chip: '#FBF3F1', chipBorder: '#EBD9D6',
+    slabTop: '#FAF2F0', slabLeft: '#EEDFDC', slabRight: '#E0CFCB', grid: '#EBD9D6',
     levels: [
-      ['#EBEDF0', '#D7DADF', '#C8CCD2'],
-      ['#9BE9A8', '#7BCB89', '#63B172'],
-      ['#40C463', '#2FA24F', '#258A42'],
-      ['#30A14E', '#23803C', '#1B6A31'],
-      ['#216E39', '#18552B', '#124523'],
+      ['#F3E7E5', '#E3D3D0', '#D5C2BF'],
+      ['#FFBDB6', '#EE9F97', '#D98880'],
+      ['#F8776D', '#D95C53', '#BC4A42'],
+      ['#DC2A22', '#B01F19', '#8E1813'],
+      ['#98120F', '#760D0B', '#5C0A08'],
     ],
-    peakTop: '#0F5132', glow: '#16A34A',
+    peakTop: '#6E0B09', glow: '#DC2A22',
   },
 };
 

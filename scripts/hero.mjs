@@ -24,23 +24,23 @@ const MAP = [
 
 const THEMES = {
   dark: {
-    text: '#E6EDF3', muted: '#8B949E', accent: '#4ADE80', bg: '#0D1117', border: '#26362D', tile: '#161B22',
+    text: '#F5ECEA', muted: '#A89694', accent: '#FF4B42', bg: '#0C0708', border: '#2E1518', tile: '#1F1012',
     shades: [ // [top, left, right] by height 1..5
-      ['#0E4429', '#0A321E', '#072517'],
-      ['#006D32', '#00521F', '#003F18'],
-      ['#26A641', '#1B7D30', '#155F24'],
-      ['#39D353', '#25A33C', '#1C7F2E'],
-      ['#86EFAC', '#3FCB6E', '#22A957'],
+      ['#5E1015', '#450B0F', '#33080B'],
+      ['#9E161A', '#771013', '#5C0C0F'],
+      ['#E5231F', '#AE1916', '#861311'],
+      ['#FF4B42', '#CC3129', '#A3251F'],
+      ['#FF9A92', '#EE5A50', '#C93F37'],
     ],
   },
   light: {
-    text: '#1F2328', muted: '#57606A', accent: '#15803D', bg: '#FFFFFF', border: '#D0D7DE', tile: '#EBEDF0',
+    text: '#241A1A', muted: '#6F5F5D', accent: '#C81E18', bg: '#FFFDFC', border: '#EBD9D6', tile: '#F3E7E5',
     shades: [
-      ['#9BE9A8', '#7BCB89', '#63B172'],
-      ['#40C463', '#2FA24F', '#258A42'],
-      ['#30A14E', '#23803C', '#1B6A31'],
-      ['#216E39', '#18552B', '#124523'],
-      ['#14532D', '#0F3F22', '#0B301A'],
+      ['#FFBDB6', '#EE9F97', '#D98880'],
+      ['#F8776D', '#D95C53', '#BC4A42'],
+      ['#DC2A22', '#B01F19', '#8E1813'],
+      ['#98120F', '#760D0B', '#5C0A08'],
+      ['#6E0B09', '#550807', '#410605'],
     ],
   },
 };
@@ -51,6 +51,17 @@ function cube(x, y, z, [top, left, right], extra = '') {
     <polygon points="${P([[x + 1, y, z], [x + 1, y + 1, z], [x + 1, y + 1, z + 1], [x + 1, y, z + 1]])}" fill="${right}"/>
     <polygon points="${P([[x, y, z + 1], [x + 1, y, z + 1], [x + 1, y + 1, z + 1], [x, y + 1, z + 1]])}" fill="${top}"/>
   </g>`;
+}
+
+// Flat contribution squares twinkling behind the block (deterministic layout).
+function field(t) {
+  let s = '', r = 7;
+  const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
+  for (let c = 0; c < 27; c++) for (let y = 0; y < 18; y++) {
+    if (rnd() > 0.1 + (c / 27) * 0.4) continue;
+    s += `<rect class="tw" style="animation-delay:${(-rnd() * 6).toFixed(2)}s" x="${484 + c * 15}" y="${16 + y * 15}" width="12" height="12" rx="2.2" fill="${t.shades[Math.floor(rnd() * 3)][0]}"/>`;
+  }
+  return s;
 }
 
 function render(t) {
@@ -77,7 +88,7 @@ function render(t) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Shehan Randika — Software Engineer</title>
-  <desc id="d">Software Engineer and full-stack developer from Sri Lanka. An isometric block of green contribution cubes rises beside the name.</desc>
+  <desc id="d">Software Engineer and full-stack developer from Sri Lanka. An isometric block of red contribution cubes rises beside the name.</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .eyebrow { font: 600 12px ui-monospace, 'Fira Code', Consolas, monospace; letter-spacing: 2.5px; fill: ${t.accent}; }
@@ -86,13 +97,15 @@ function render(t) {
     .mono { font: 13px ui-monospace, 'Fira Code', Consolas, monospace; fill: ${t.muted}; }
     .rise { animation: rise .7s cubic-bezier(.2,.9,.3,1.2) both; }
     .bob { animation: bob 4s ease-in-out infinite; }
+    .tw { opacity: .28; animation: tw 6s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .06; } 50% { opacity: .5; } }
     .in { animation: in .8s ease both; }
     .caret { animation: blink 1s steps(1) infinite; fill: ${t.accent}; }
     @keyframes rise { from { opacity: 0; transform: translateY(-40px); } to { opacity: 1; transform: none; } }
     @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
     @keyframes in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
     @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .rise, .bob, .in, .caret { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .rise, .bob, .in, .caret, .tw { animation: none; } }
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="${t.bg}" stroke="${t.border}"/>
   <g class="in"><text class="eyebrow" x="40" y="88">SOFTWARE ENGINEER · FULL-STACK · SRI LANKA</text></g>
@@ -101,6 +114,7 @@ function render(t) {
   <text class="tag" x="40" y="206">Software that solves real problems.</text></g>
   <g class="in" style="animation-delay:.45s"><text class="mono" x="40" y="250">~/ $ build --with .NET TypeScript PostgreSQL</text>
   <rect class="caret" x="370" y="239" width="8" height="14"/></g>
+  ${field(t)}
   ${tiles}
   ${cubes}
   ${floaters}
