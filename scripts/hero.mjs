@@ -6,10 +6,10 @@
 
 import { mkdir, writeFile } from 'node:fs/promises';
 
-const W = 900, H = 300;
+const W = 900, H = 344;
 const C = Math.cos(Math.PI / 6), S = Math.sin(Math.PI / 6);
 const U = 20; // cube edge in px
-const ORIGIN = [688, 104];
+const ORIGIN = [694, 128];
 const iso = (x, y, z) => [ORIGIN[0] + (x - y) * C * U, ORIGIN[1] + (x + y) * S * U - z * U];
 const P = (l) => l.map(([x, y, z]) => iso(x, y, z).map((v) => v.toFixed(1)).join(',')).join(' ');
 
@@ -57,10 +57,44 @@ function cube(x, y, z, [top, left, right], extra = '') {
 function field(t) {
   let s = '', r = 7;
   const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
-  for (let c = 0; c < 27; c++) for (let y = 0; y < 18; y++) {
+  for (let c = 0; c < 27; c++) for (let y = 0; y < 21; y++) {
     if (rnd() > 0.1 + (c / 27) * 0.4) continue;
     s += `<rect class="tw" style="animation-delay:${(-rnd() * 6).toFixed(2)}s" x="${484 + c * 15}" y="${16 + y * 15}" width="12" height="12" rx="2.2" fill="${t.shades[Math.floor(rnd() * 3)][0]}"/>`;
   }
+  return s;
+}
+
+// The name, drawn in contribution cells on a 7-row pixel font. The cells start
+// scattered over the whole banner, fly in to form the name, hold, and scatter again.
+const FONT = {
+  S: ['01111', '10000', '10000', '01110', '00001', '00001', '11110'],
+  H: ['10001', '10001', '10001', '11111', '10001', '10001', '10001'],
+  E: ['11111', '10000', '10000', '11110', '10000', '10000', '11111'],
+  A: ['01110', '10001', '10001', '11111', '10001', '10001', '10001'],
+  N: ['10001', '11001', '11001', '10101', '10011', '10011', '10001'],
+  R: ['11110', '10001', '10001', '11110', '10100', '10010', '10001'],
+  D: ['11110', '10001', '10001', '10001', '10001', '10001', '11110'],
+  I: ['111', '010', '010', '010', '010', '010', '111'],
+  K: ['10001', '10010', '10100', '11000', '10100', '10010', '10001'],
+};
+function name(t) {
+  const PITCH = 11.2, CELL = 9.8, X0 = 40;
+  let s = '', r = 99;
+  const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
+  ['SHEHAN', 'RANDIKA'].forEach((word, line) => {
+    let col = 0;
+    for (const ch of word) {
+      FONT[ch].forEach((row, y) => [...row].forEach((on, c) => {
+        if (on !== '1') return;
+        const px = X0 + (col + c) * PITCH, py = 66 + line * 92 + y * PITCH;
+        const dx = 20 + rnd() * (W - 50) - px, dy = 14 + rnd() * (H - 38) - py;
+        const delay = 0.2 + (col + c) * 0.035 + rnd() * 0.5;
+        const fill = rnd() < 0.16 ? t.shades[3][0] : t.shades[2][0];
+        s += `<rect class="cell" style="--x:${dx.toFixed(0)}px;--y:${dy.toFixed(0)}px;animation-delay:${delay.toFixed(2)}s" x="${px.toFixed(1)}" y="${py.toFixed(1)}" width="${CELL}" height="${CELL}" rx="1.8" fill="${fill}"/>`;
+      }));
+      col += FONT[ch][0].length + 1;
+    }
+  });
   return s;
 }
 
@@ -88,11 +122,17 @@ function render(t) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
   <title id="t">Shehan Randika — Software Engineer</title>
-  <desc id="d">Software Engineer and full-stack developer from Sri Lanka. An isometric block of red contribution cubes rises beside the name.</desc>
+  <desc id="d">Software Engineer and full-stack developer from Sri Lanka. An isometric block of red contribution cubes rises beside the name, which assembles itself from red contribution cells.</desc>
   <style>
     text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
     .eyebrow { font: 600 12px ui-monospace, 'Fira Code', Consolas, monospace; letter-spacing: 2.5px; fill: ${t.accent}; }
-    .name { font-weight: 800; font-size: 50px; fill: ${t.text}; letter-spacing: -1px; }
+    .cell { animation: gather 26s infinite both; }
+    @keyframes gather {
+      0% { transform: translate(var(--x), var(--y)); opacity: .25; animation-timing-function: ease-in-out; }
+      2% { transform: translate(var(--x), var(--y)); opacity: .8; animation-timing-function: cubic-bezier(.6,0,.15,1); }
+      8%, 94% { transform: none; opacity: 1; animation-timing-function: cubic-bezier(.6,0,.4,1); }
+      100% { transform: translate(var(--x), var(--y)); opacity: .25; }
+    }
     .tag { font-size: 17px; fill: ${t.muted}; }
     .mono { font: 13px ui-monospace, 'Fira Code', Consolas, monospace; fill: ${t.muted}; }
     .rise { animation: rise .7s cubic-bezier(.2,.9,.3,1.2) both; }
@@ -105,19 +145,19 @@ function render(t) {
     @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
     @keyframes in { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
     @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .rise, .bob, .in, .caret, .tw { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .rise, .bob, .in, .caret, .tw, .cell { animation: none; } }
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="${t.bg}" stroke="${t.border}"/>
-  <g class="in"><text class="eyebrow" x="40" y="88">SOFTWARE ENGINEER · FULL-STACK · SRI LANKA</text></g>
-  <g class="in" style="animation-delay:.15s"><text class="name" x="38" y="146">Shehan Randika</text></g>
-  <g class="in" style="animation-delay:.3s"><text class="tag" x="40" y="182">Thoughtful interfaces. Reliable APIs.</text>
-  <text class="tag" x="40" y="206">Software that solves real problems.</text></g>
-  <g class="in" style="animation-delay:.45s"><text class="mono" x="40" y="250">~/ $ build --with .NET TypeScript PostgreSQL</text>
-  <rect class="caret" x="370" y="239" width="8" height="14"/></g>
+  <g class="in"><text class="eyebrow" x="40" y="44">SOFTWARE ENGINEER · FULL-STACK · SRI LANKA</text></g>
+  <g class="in" style="animation-delay:.3s"><text class="tag" x="40" y="272" style="font-size:16px">Thoughtful interfaces. Reliable APIs.</text>
+  <text class="tag" x="40" y="294" style="font-size:16px">Software that solves real problems.</text></g>
+  <g class="in" style="animation-delay:.45s"><text class="mono" x="40" y="322">~/ $ build --with .NET TypeScript PostgreSQL</text>
+  <rect class="caret" x="370" y="311" width="8" height="14"/></g>
   ${field(t)}
   ${tiles}
   ${cubes}
   ${floaters}
+  ${name(t)}
 </svg>`;
 }
 
