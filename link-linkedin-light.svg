@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="66" viewBox="0 0 290 66" role="img" aria-labelledby="t d">
+<title id="t">LinkedIn</title><desc id="d">Open LinkedIn</desc>
+<style>
+text { font: 15px ui-monospace, 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #241A1A; }
+.h { font-size: 18px; font-weight: 700; } .m { fill: #6F5F5D; } .s { font-size: 12px; fill: #6F5F5D; } .a { fill: #C81E18; } .b { font-weight: 700; }
+.n { font-size: 20px; font-weight: 700; } .mid { text-anchor: middle; } .end { text-anchor: end; }
+.pop, .drop, .show { animation: 26s cubic-bezier(.2,.9,.3,1) infinite backwards; transform-box: fill-box; transform-origin: center; }
+.pop { animation-name: pop; } .drop { animation-name: drop; } .show { animation-name: show; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.1); } 1.6%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: scale(.1); } }
+@keyframes drop { 0% { opacity: 0; transform: translateY(-70px); } 2%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: translateY(-20px); } }
+@keyframes show { 0% { opacity: 0; } 1.5%, 95% { opacity: 1; } 96.5%, 100% { opacity: 0; } }
+@keyframes pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .pop, .drop, .show, .pulse { animation: none; } }
+</style>
+<rect x=".5" y=".5" width="289" height="65" rx="10" fill="#FFFDFC" stroke="#EBD9D6"/>
+<g transform="translate(88 18)" fill="none" stroke="#C81E18" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v18H3zM8 11v6M8 7.500v.1M12 17v-6M12 14c0-4 5-4 5 0v3"/></g><text x="124" y="36" class="b" style="font-size:16px">LinkedIn</text><rect class="pop" style="animation-delay:0.30s" x="124.0" y="45.0" width="5" height="5" rx="0.9" fill="#FFBDB6"/><rect class="pop" style="animation-delay:0.38s" x="132.0" y="45.0" width="5" height="5" rx="0.9" fill="#FFBDB6"/><rect class="pop" style="animation-delay:0.46s" x="140.0" y="45.0" width="5" height="5" rx="0.9" fill="#FFBDB6"/><rect class="pop" style="animation-delay:0.54s" x="148.0" y="45.0" width="5" height="5" rx="0.9" fill="#F8776D"/><rect class="pop" style="animation-delay:0.62s" x="156.0" y="45.0" width="5" height="5" rx="0.9" fill="#F8776D"/><rect class="pop" style="animation-delay:0.70s" x="164.0" y="45.0" width="5" height="5" rx="0.9" fill="#DC2A22"/><rect class="pop" style="animation-delay:0.78s" x="172.0" y="45.0" width="5" height="5" rx="0.9" fill="#DC2A22"/><rect class="pop" style="animation-delay:0.86s" x="180.0" y="45.0" width="5" height="5" rx="0.9" fill="#98120F"/><rect class="pop" style="animation-delay:0.94s" x="188.0" y="45.0" width="5" height="5" rx="0.9" fill="#98120F"/>
+</svg>

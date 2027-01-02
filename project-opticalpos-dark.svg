@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="156" viewBox="0 0 444 156" role="img" aria-labelledby="t d">
+<title id="t">OpticalPOS</title><desc id="d">Point of sale for optical stores: stock, invoices, payments and income reports. TypeScript, Next.js, PostgreSQL, JWT.</desc>
+<style>
+text { font: 15px ui-monospace, 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #F5ECEA; }
+.h { font-size: 18px; font-weight: 700; } .m { fill: #A89694; } .s { font-size: 12px; fill: #A89694; } .a { fill: #FF4B42; } .b { font-weight: 700; }
+.n { font-size: 20px; font-weight: 700; } .mid { text-anchor: middle; } .end { text-anchor: end; }
+.pop, .drop, .show { animation: 26s cubic-bezier(.2,.9,.3,1) infinite backwards; transform-box: fill-box; transform-origin: center; }
+.pop { animation-name: pop; } .drop { animation-name: drop; } .show { animation-name: show; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.1); } 1.6%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: scale(.1); } }
+@keyframes drop { 0% { opacity: 0; transform: translateY(-70px); } 2%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: translateY(-20px); } }
+@keyframes show { 0% { opacity: 0; } 1.5%, 95% { opacity: 1; } 96.5%, 100% { opacity: 0; } }
+@keyframes pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .pop, .drop, .show, .pulse { animation: none; } }
+</style>
+<rect x=".5" y=".5" width="443" height="155" rx="10" fill="#0C0708" stroke="#2E1518"/>
+<g class="show" style="animation-delay:0.20s"><path d="M24 24h15v18H27a3 3 0 010-6h12M24 39V24" fill="none" stroke="#A89694" stroke-width="1.8"/><text x="50" y="39" class="a b">OpticalPOS</text><text x="24" y="72" class="" style="font-size:14px">Point of sale for optical stores: stock,</text><text x="24" y="94" class="" style="font-size:14px">invoices, payments and income reports.</text></g><rect class="pop" style="animation-delay:0.40s" x="364.0" y="27.0" width="11" height="11" rx="2.0" fill="#5E1015"/><rect class="pop" style="animation-delay:0.52s" x="379.0" y="27.0" width="11" height="11" rx="2.0" fill="#9E161A"/><rect class="pop" style="animation-delay:0.64s" x="394.0" y="27.0" width="11" height="11" rx="2.0" fill="#E5231F"/><rect class="pop" style="animation-delay:0.76s" x="409.0" y="27.0" width="11" height="11" rx="2.0" fill="#FF7A70"/><rect class="pop" style="animation-delay:0.50s" x="24.0" y="119.0" width="12" height="12" rx="2.2" fill="#E5231F"/><g class="show" style="animation-delay:0.60s"><text x="44" y="130" class="b" style="font-size:13px">TypeScript</text></g><g class="show" style="animation-delay:0.80s"><rect x="144.0" y="114" width="69.8" height="23" rx="5" fill="#160B0D" stroke="#2E1518"/><text x="178.9" y="130" class="s mid">Next.js</text></g><g class="show" style="animation-delay:0.95s"><rect x="221.8" y="114" width="92.0" height="23" rx="5" fill="#160B0D" stroke="#2E1518"/><text x="267.8" y="130" class="s mid">PostgreSQL</text></g><g class="show" style="animation-delay:1.10s"><rect x="321.8" y="114" width="40.2" height="23" rx="5" fill="#160B0D" stroke="#2E1518"/><text x="341.9" y="130" class="s mid">JWT</text></g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-labelledby="t d">
+<title id="t">Projects</title><desc id="d">Selected public repositories</desc>
+<style>
+text { font: 15px ui-monospace, 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #F5ECEA; }
+.h { font-size: 18px; font-weight: 700; } .m { fill: #A89694; } .s { font-size: 12px; fill: #A89694; } .a { fill: #FF4B42; } .b { font-weight: 700; }
+.n { font-size: 20px; font-weight: 700; } .mid { text-anchor: middle; } .end { text-anchor: end; }
+.pop, .drop, .show { animation: 26s cubic-bezier(.2,.9,.3,1) infinite backwards; transform-box: fill-box; transform-origin: center; }
+.pop { animation-name: pop; } .drop { animation-name: drop; } .show { animation-name: show; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.1); } 1.6%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: scale(.1); } }
+@keyframes drop { 0% { opacity: 0; transform: translateY(-70px); } 2%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: translateY(-20px); } }
+@keyframes show { 0% { opacity: 0; } 1.5%, 95% { opacity: 1; } 96.5%, 100% { opacity: 0; } }
+@keyframes pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .pop, .drop, .show, .pulse { animation: none; } }
+</style>
+<rect x=".5" y=".5" width="899" height="59" rx="10" fill="#0C0708" stroke="#2E1518"/>
+<rect x="28" y="26" width="12" height="12" rx="2" fill="#E5231F"/><text x="50" y="37"><tspan class="h">projects</tspan><tspan class="m" dx="12">gh repo list --public</tspan></text>
+</svg>

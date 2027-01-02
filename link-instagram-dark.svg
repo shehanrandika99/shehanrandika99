@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="66" viewBox="0 0 290 66" role="img" aria-labelledby="t d">
+<title id="t">Instagram</title><desc id="d">Open Instagram</desc>
+<style>
+text { font: 15px ui-monospace, 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace; fill: #F5ECEA; }
+.h { font-size: 18px; font-weight: 700; } .m { fill: #A89694; } .s { font-size: 12px; fill: #A89694; } .a { fill: #FF4B42; } .b { font-weight: 700; }
+.n { font-size: 20px; font-weight: 700; } .mid { text-anchor: middle; } .end { text-anchor: end; }
+.pop, .drop, .show { animation: 26s cubic-bezier(.2,.9,.3,1) infinite backwards; transform-box: fill-box; transform-origin: center; }
+.pop { animation-name: pop; } .drop { animation-name: drop; } .show { animation-name: show; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+@keyframes pop { 0% { opacity: 0; transform: scale(.1); } 1.6%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: scale(.1); } }
+@keyframes drop { 0% { opacity: 0; transform: translateY(-70px); } 2%, 95% { opacity: 1; transform: none; } 96.5%, 100% { opacity: 0; transform: translateY(-20px); } }
+@keyframes show { 0% { opacity: 0; } 1.5%, 95% { opacity: 1; } 96.5%, 100% { opacity: 0; } }
+@keyframes pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) { .pop, .drop, .show, .pulse { animation: none; } }
+</style>
+<rect x=".5" y=".5" width="289" height="65" rx="10" fill="#0C0708" stroke="#2E1518"/>
+<g transform="translate(83 18)" fill="none" stroke="#FF4B42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10a4 4 0 014 4v10a4 4 0 01-4 4H7a4 4 0 01-4-4V7a4 4 0 014-4zM12 8a4 4 0 100 8 4 4 0 000-8zM17.3 6.6v.1"/></g><text x="119" y="36" class="b" style="font-size:16px">Instagram</text><rect class="pop" style="animation-delay:0.30s" x="119.0" y="45.0" width="5" height="5" rx="0.9" fill="#5E1015"/><rect class="pop" style="animation-delay:0.38s" x="127.0" y="45.0" width="5" height="5" rx="0.9" fill="#5E1015"/><rect class="pop" style="animation-delay:0.46s" x="135.0" y="45.0" width="5" height="5" rx="0.9" fill="#5E1015"/><rect class="pop" style="animation-delay:0.54s" x="143.0" y="45.0" width="5" height="5" rx="0.9" fill="#9E161A"/><rect class="pop" style="animation-delay:0.62s" x="151.0" y="45.0" width="5" height="5" rx="0.9" fill="#9E161A"/><rect class="pop" style="animation-delay:0.70s" x="159.0" y="45.0" width="5" height="5" rx="0.9" fill="#9E161A"/><rect class="pop" style="animation-delay:0.78s" x="167.0" y="45.0" width="5" height="5" rx="0.9" fill="#E5231F"/><rect class="pop" style="animation-delay:0.86s" x="175.0" y="45.0" width="5" height="5" rx="0.9" fill="#E5231F"/><rect class="pop" style="animation-delay:0.94s" x="183.0" y="45.0" width="5" height="5" rx="0.9" fill="#E5231F"/><rect class="pop" style="animation-delay:1.02s" x="191.0" y="45.0" width="5" height="5" rx="0.9" fill="#FF7A70"/><rect class="pop" style="animation-delay:1.10s" x="199.0" y="45.0" width="5" height="5" rx="0.9" fill="#FF7A70"/>
+</svg>
